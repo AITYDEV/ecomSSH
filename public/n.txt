@@ -1,0 +1,140 @@
+❌ ⚠️ ℹ️ ❗ ✔️ ❓ 🔒 📎 ⬆️ ⬇️ ✏️ 🔄 🗑️ ⭐ 🤖 💬
+
+git => version control system  **img
+
+aprés installation ✏️ git -v
+outils indisensable lors 
+	des stages ou bien 
+	le travail en equipe
+	sauvgarder vos projet perso
+	meme des données perso (pdf images .....)
+et les recuperer à chaque fois
+
+travail d'equipe avec control des version d'un ssytem (app, dossier , des ifhiers perso ....) **img
+
+repo <=> repository  **img
+
+
+commits <=> version
+sur chaque repo on trouve des commits (commit => version du sytème ) **img
+alors cahqe commit est uen version du code ou on trouve des modifications apportées sur le projet 
+comme 
+	modification de code 
+	ajout des fichiers images 
+	sup des fichiers
+	modification des fichiers
+
+on peut trouver tous (CRUD) dans un seul commit
+
+alors cahque utilisateur (acteur dans un prijet) peut apporter ces propres commitss ** img
+
+mais les commits apportées par les acteur seront enregistrer dans le dossier local (local repository)
+
+
+aprés en les envoyer vers remote repository (cloud git) comme ==> git hub, git lab, bit Buckets
+
+git hub, git lab, bit Buckets sont des Cloud git ou bien remote repository
+
+alors apres l'upload vers le dossier en cloud , les utilisateurs peuvent y accéder dpuis remote repositoy,
+ pour récupérer la version recente on bien  un version ultérieur
+=============================================================================================================================
+
+créer un dossier et ajouter dedans ficheirs txt
+on peut sauvgarder toutes modifications sou forms de steps avec des commentaires  (gestion des version)
+on peut bien se deplacer entre tous ces versions
+
+
+declarer ce dossier comme (git repo => LOCAL REPOSITORY)
+ouvrrir le dossier dans terminal
+✏️git init => Initialized empty Git repository in C:/__Git/.git/
+	aprés exe de cette commande il vas crer un repo vide + les ficheirs de congif (masquers= > dossier .git)
+	
+pour terminer l configuration du REPO => ajouter user name + email 
+	✏️git config --global user.name "nom perso"
+	✏️git config --global user.email "seo.naturel@gmail" ou (l'adresse de l'entreprise en cas de travail d'equipe)
+
+aprés vérification total 
+
+✔ Vérification complète recommandée
+	✏️git config --list
+		ou
+	✏️git config --global --list
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+
+aprés configuration et verification ==> ouvrr en vscode 
+		expoloiter tool pour faciliter la gestion du REPO
+
+
+aprés l'ouverture (U) dans le fichier texte 
+	U => UNTRACKED non suivie par le GIT REPO (si il yaura des modifications ...)
+	⚠️ si ce ficheir est supprimer on peut plus le recupérer comme version 
+
+
+comme on a dit avant il faut mettre des commits (commit <=> version ) 
+	dans ce cas je peut suivre tout modification ....
+
+
+ouvrir le terminal 
+	✏️ git status => m'aaficher les fichiers 
+		not commits yet mais il y-a des UNTRACKEed
+
+crer fichier txt 2
+	✏️ git add notice.txt
+		✔️ A => index added => pret pour être ajouter dans une (commit) version
+		✔️ M => modied  (apres modification)
+
+	✏️ git status => m'aaficher les fichiers avec les changements
+
+	✏️ git commit -m "add file notice.txt" ==> ❗ajouter toujours des "comentaires" pour décrire les modifications apportés 
+												pour savoir la version à restaurer depuis cloud (REMOTE REPOSITORY) git hub, git Buckets, git lab
+
+
+
+	✏️ git status => ❗ On branch master
+
+	✏️ git log => ❗verifier si les commits sont sauvgardeées ou non 
+			❗ => commit 	hash commit ab4ac386cc357e527b7694472b3d6ee24cdf84d6 (HEAD -> master)
+			❗ => auteur 	Author: C:\__Gitgit config --global AITYDEV <seo.naturel@gmail.com>
+			❗ => date 		Date:   Mon Feb 23 01:30:19 2026 +0000
+		VERSON CONTROL SYSYTEM 
+
+ajouter une nouvelle version 
+	ajouter un ligne dans le ficheir 
+
+		❗ new line
+	✏️ git add notice.txt
+			✔️ A => index added => pret pour être ajouter dans une (commit) version
+			✔️ M => modied  (apres modification)
+	✏️ git commit -m "version finale" 
+
+	aprés fichier dans "M" => aprés cha modification affiche [M]
+
+	❗  git log
+		deux version avec [date + auteur + commentaires +  commit hash]
+			
+
+	🔒 => (HEAD -> master) la derniere version (commit => modifcation ) de  mon projet 
+
+
+alors assayons de resaurer la version ultérieure (9diiiiiima)
+		🔒 => ajouter dabors une troisieme ligne puis ❗  git checkout [........commit trash ]
+	il va nous afficher un message comme quoi il ya ❗  des risques de perte de données .....
+
+	solution possible 
+	🔒 		Situation					Commande
+	-------------------------------------------------------
+			Garder les modifications		git commit
+			Sauvegarde temporaire			git stash
+			Supprimer modifications			git restore ou git reset --hard
+
+
+
+
+
+git UI 
+    maniipuler
+
+ajouter extension 
+    git lens
+    git history 

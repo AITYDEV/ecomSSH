@@ -1,0 +1,67 @@
+
+
+
+.home{
+    padding: 4rem 2rem;
+    background-color: #c3e4f1;
+    text-align: center;
+}
+
+.slogan h1{
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+    color: #2707c3;
+}
+.slogan p{
+    font-size: 1rem;
+    color: #333;
+    max-width: 750px;
+    margin: 2rem auto;
+}
+
+.news{
+    display: flex;
+    gap: 2rem;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+.grid{
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin: 1rem 0;
+}
+.card{
+    background-color: #fff;
+    padding: 1rem;
+    border-radius: 8px;
+    flex: 1 1 120px;
+    max-width: 180px;
+
+    display: flex;
+    flex-direction:column ;
+    gap: 0.5rem;
+    align-items: center;
+}
+.card img{
+    max-width: 100px;
+}
+.card h4{
+    margin: 0;
+    font-size: 1rem;
+    color: #2707c3;
+}
+.news h3{
+    color: #2707c3;
+}
+@media (max-width:768px){
+    .news{
+        flex-direction: column;
+    }
+    .slogan h1{
+        font-size: 1.8rem;
+    }
+
+}
